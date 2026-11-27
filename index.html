@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Educational crypto market research demo using synthetic data.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Crypto AI Analyst</title>
+</head>
+<body>
+  <header class="top">
+    <div><div class="eyebrow">EDUCATIONAL MARKET RESEARCH</div><h1>Crypto AI Analyst</h1></div>
+    <span class="pill">DEMO</span>
+  </header>
+  <main>
+    <section class="panel controls">
+      <label>Demo market<select id="asset"><option>BTC-USD (synthetic)</option><option>ETH-USD (synthetic)</option><option>SOL-USD (synthetic)</option></select></label>
+      <label>Timeframe<select id="timeframe"><option>15-minute</option><option selected>1-hour</option><option>4-hour</option></select></label>
+      <button id="refresh">Generate new demo</button>
+    </section>
+    <section class="metrics">
+      <article class="metric"><span>Latest demo close</span><strong id="price">—</strong></article>
+      <article class="metric"><span>RSI (14)</span><strong id="rsi">—</strong></article>
+      <article class="metric"><span>EMA 20</span><strong id="ema20">—</strong></article>
+      <article class="metric"><span>EMA 50</span><strong id="ema50">—</strong></article>
+    </section>
+    <section class="panel">
+      <div class="section-head"><h2>Price chart</h2><span class="muted">Fictional OHLC candles</span></div>
+      <canvas id="priceChart" aria-label="Synthetic candlestick chart"></canvas>
+      <div class="legend"><span>▮ Candles</span><span>— EMA 20</span><span>— EMA 50</span></div>
+    </section>
+    <section class="panel">
+      <div class="section-head"><h2>Market condition</h2><span class="muted">Indicator description</span></div>
+      <div class="insight"><span>Trend context</span><strong id="trend">—</strong></div>
+      <div class="insight"><span>Momentum context</span><strong id="momentum">—</strong></div>
+      <div class="insight"><span>Volatility context</span><strong id="volatility">—</strong></div>
+      <div class="insight"><span>Volume context</span><strong id="volume">—</strong></div>
+    </section>
+    <section class="panel">
+      <div class="section-head"><h2>RSI (14)</h2><span class="muted">Reference levels: 30 / 70</span></div>
+      <canvas id="rsiChart" aria-label="Synthetic RSI chart"></canvas>
+    </section>
+    <section class="panel">
+      <h2>About this demo</h2>
+      <p>This app uses randomly generated synthetic market data. It is not connected to TradingView, an exchange, or live prices. It does not provide buy/sell signals, predictions, or financial advice.</p>
+      <button class="secondary" id="install" hidden>Install app</button>
+      <p class="tiny" id="installHelp">On Android Chrome, use the browser menu → “Add to Home screen” or “Install app” after hosting this site on HTTPS.</p>
+    </section>
+  </main>
+  <footer>Crypto AI Analyst · Free educational PWA demo</footer>
+  <script src="app.js"></script>
+</body>
+</html>
